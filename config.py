@@ -1,0 +1,6 @@
+import os
+
+TOKEN = os.getenv("TOKEN")
+DATABASE_URL = os.getenv("DATABASE_URL")
+
+ALLOWED_USERS = [1858358195, 1078400998]
